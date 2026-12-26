@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bitdefender badge icon">
+  <rect width="64" height="64" rx="16" fill="#A64B2A"/>
+  <path d="M21 17H34.5C40.5 17 44 20.3 44 25C44 28.1 42.3 30.3 39.6 31.3C43 32.2 45 34.9 45 38.6C45 43.9 40.9 47 34.4 47H21V17ZM28 28.8H33.2C35.8 28.8 37.2 27.6 37.2 25.7C37.2 23.8 35.8 22.6 33.2 22.6H28V28.8ZM28 41.2H33.6C36.6 41.2 38.1 39.9 38.1 37.7C38.1 35.5 36.5 34.3 33.6 34.3H28V41.2Z" fill="#F6F6F2"/>
+  <path d="M18 17L21 20V17H18Z" fill="#F9F0DE"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LicenScope emblem">
+  <rect width="64" height="64" rx="14" fill="#1E2421"/>
+  <rect x="6" y="6" width="52" height="52" rx="10" fill="none" stroke="#9A6D1F" stroke-width="1.5" stroke-opacity="0.7"/>
+  <path d="M19 18H40L46 24V46H19V18Z" fill="#1B4D3E" stroke="#E2EEE9" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M40 18V24H46" fill="none" stroke="#E2EEE9" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M25 31H35M25 37H31" stroke="#F9F0DE" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="40" cy="39" r="6.5" fill="#1E2421" stroke="#E3CCA0" stroke-width="2"/>
+  <path d="M44.5 43.5L49 48" stroke="#A64B2A" stroke-width="3" stroke-linecap="round"/>
+</svg>

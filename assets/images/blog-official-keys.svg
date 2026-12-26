@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Illustration contrasting verified official publisher license channels with risky gray-market key resellers">
+  <rect width="640" height="360" rx="20" fill="#F9F0DE"/>
+  <rect x="44" y="54" width="260" height="252" rx="18" fill="#FFFFFF" stroke="#1B4D3E" stroke-width="2"/>
+  <circle cx="94" cy="106" r="26" fill="#E2EEE9"/>
+  <path d="M94 90L107 95V106C107 114.5 101.2 121.6 94 123.5C86.8 121.6 81 114.5 81 106V95L94 90Z" fill="#1B4D3E"/>
+  <path d="M88.5 106.5L92.5 110.5L100 102.5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="166" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1B4D3E">OFFICIAL CHANNEL</text>
+  <text x="70" y="196" font-family="Newsreader, Georgia, serif" font-size="22" font-weight="600" fill="#1E2421">Verified Publisher</text>
+  <rect x="70" y="218" width="206" height="10" rx="5" fill="#E2EEE9"/>
+  <rect x="70" y="238" width="164" height="10" rx="5" fill="#E2EEE9"/>
+  <rect x="70" y="258" width="186" height="10" rx="5" fill="#E2EEE9"/>
+
+  <rect x="336" y="54" width="260" height="252" rx="18" fill="#FFFFFF" stroke="#A64B2A" stroke-width="2" stroke-dasharray="7 5"/>
+  <circle cx="386" cy="106" r="26" fill="#F8EAE3"/>
+  <path d="M386 92L402 120H370L386 92Z" fill="#A64B2A"/>
+  <line x1="386" y1="103" x2="386" y2="111" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="386" cy="115.5" r="1.4" fill="#FFFFFF"/>
+  <text x="362" y="166" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#A64B2A">HIGH RISK</text>
+  <text x="362" y="196" font-family="Newsreader, Georgia, serif" font-size="22" font-weight="600" fill="#1E2421">Gray-Market Keys</text>
+  <rect x="362" y="218" width="206" height="10" rx="5" fill="#F8EAE3"/>
+  <rect x="362" y="238" width="146" height="10" rx="5" fill="#F8EAE3"/>
+  <rect x="362" y="258" width="178" height="10" rx="5" fill="#F8EAE3"/>
+
+  <!-- Center Divider Badge -->
+  <circle cx="320" cy="180" r="22" fill="#1E2421"/>
+  <text x="311" y="185" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#F6F6F2">VS</text>
+</svg>

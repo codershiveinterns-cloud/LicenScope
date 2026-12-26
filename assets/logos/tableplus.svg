@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="TablePlus badge icon">
+  <rect width="64" height="64" rx="16" fill="#4A5238"/>
+  <rect x="15" y="17" width="34" height="30" rx="5" fill="#F6F6F2"/>
+  <rect x="15" y="17" width="34" height="10" rx="5" fill="#9A6D1F"/>
+  <rect x="15" y="22" width="34" height="5" fill="#9A6D1F"/>
+  <line x1="27" y1="27" x2="27" y2="47" stroke="#4A5238" stroke-width="2"/>
+  <line x1="15" y1="36" x2="49" y2="36" stroke="#4A5238" stroke-width="2"/>
+  <circle cx="43" cy="43" r="8" fill="#1B4D3E" stroke="#F6F6F2" stroke-width="2"/>
+  <path d="M43 39.5V46.5M39.5 43H46.5" stroke="#F6F6F2" stroke-width="2" stroke-linecap="round"/>
+</svg>
